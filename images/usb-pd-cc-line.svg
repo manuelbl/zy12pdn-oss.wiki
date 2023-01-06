@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="751px" height="191px" viewBox="0 0 751 191" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="background: #FFFFFF;">
+    <title>usb-pd-cc-line</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Power-source-signals" transform="translate(52.000000, 27.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#C8DCF1" x="0" y="5.68434189e-14" width="197" height="128" rx="10"></rect>
+            <text id="Source" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="84.5148846" y="143.977604">Source</tspan>
+            </text>
+            <text id="VBUS" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" letter-spacing="0.111111111" fill="#000000">
+                <tspan x="154.820051" y="44.4291467">VBUS</tspan>
+            </text>
+            <text id="CC1" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" letter-spacing="0.111111111" fill="#000000">
+                <tspan x="163.711135" y="59.9658402">CC1</tspan>
+            </text>
+            <text id="CC2" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" letter-spacing="0.111111111" fill="#000000">
+                <tspan x="163.711135" y="75.5025337">CC2</tspan>
+            </text>
+            <text id="GND" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" letter-spacing="0.111111111" fill="#000000">
+                <tspan x="159.964333" y="91.0392272">GND</tspan>
+            </text>
+        </g>
+        <g id="Power-sink-signals" transform="translate(509.000000, 27.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#C8DCF1" x="0" y="5.68434189e-14" width="197" height="128" rx="10"></rect>
+            <text id="Sink" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="88.5080646" y="143.977604">Sink</tspan>
+            </text>
+            <text id="VBUS" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="18.3037109" y="46">VBUS</tspan>
+            </text>
+            <text id="CC1" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="18.0771484" y="62">CC1</tspan>
+            </text>
+            <text id="CC2" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="18.0771484" y="78">CC2</tspan>
+            </text>
+            <text id="GND" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="18.7617188" y="94">GND</tspan>
+            </text>
+        </g>
+        <g id="USB-C-cable-signals" transform="translate(239.000000, 50.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#CFE1F4" x="10" y="5.68434189e-14" width="260" height="86"></rect>
+            <text id="USB-C-cable" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="114.671732" y="98.0228216">USB-C cable</tspan>
+            </text>
+            <text id="CC" font-family="DINAlternate-Bold, DIN Alternate" font-size="10" font-weight="bold" fill="#000000">
+                <tspan x="133.294291" y="53.0228216">CC</tspan>
+            </text>
+            <line x1="-5.76182787e-15" y1="20" x2="280" y2="20" id="VBUS" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="5.32423642e-18" y1="35" x2="22" y2="35" id="CC1-left" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="22.5" y1="35" x2="40" y2="42" id="CC1-left-Copy" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="22.5" y1="50" x2="40.5" y2="42" id="CC1-left-Copy-2" stroke="#333333" stroke-linecap="square" stroke-dasharray="1,5"></line>
+            <line x1="240.5" y1="43" x2="258" y2="50" id="CC1-left-Copy" stroke="#333333" stroke-linecap="square" transform="translate(249.250000, 46.500000) scale(-1, -1) translate(-249.250000, -46.500000) "></line>
+            <line x1="239.5" y1="43" x2="257.5" y2="35" id="CC1-left-Copy-2" stroke="#333333" stroke-linecap="square" stroke-dasharray="1,5" transform="translate(248.500000, 39.000000) scale(-1, -1) translate(-248.500000, -39.000000) "></line>
+            <line x1="5.32423642e-18" y1="50" x2="22" y2="50" id="CC2-left" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="258" y1="35" x2="280" y2="35" id="CC1-right" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="258" y1="50" x2="280" y2="50" id="CC2-right" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="2.53711188e-14" y1="67" x2="280" y2="67" id="GND" stroke="#333333" stroke-linecap="square"></line>
+            <line x1="40" y1="42" x2="240.5" y2="42.5" id="CC" stroke="#333333" stroke-linecap="square"></line>
+        </g>
+    </g>
+</svg>

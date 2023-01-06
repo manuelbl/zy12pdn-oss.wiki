@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="947px" height="464px" viewBox="0 0 947 464" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="background: #FFFFFF;">
+    <title>usb-pd-power-negotiation</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Source" transform="translate(179.000000, 34.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#C8DCF1" x="0" y="0" width="137" height="24"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="51.4453125" y="16">Source</tspan>
+            </text>
+        </g>
+        <g id="Source-Copy" transform="translate(673.000000, 34.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#C8DCF1" x="0" y="0" width="137" height="24"></rect>
+            <text id="Sink" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="57.7822266" y="16">Sink</tspan>
+            </text>
+        </g>
+        <line x1="248.5" y1="58.5" x2="248.5" y2="443.5" id="Source-Line" stroke="#333333" stroke-linecap="square" stroke-dasharray="1,4"></line>
+        <line x1="741.5" y1="58.5" x2="741.5" y2="443.5" id="Sink-Line" stroke="#333333" stroke-linecap="square" stroke-dasharray="1,4"></line>
+        <g id="Capabilities" transform="translate(248.000000, 208.000000)">
+            <path id="Arrow" d="M485.809343,6.31908161 L486.245131,6.56421223 L494.245131,11.0642122 L495.019864,11.5 L494.245131,11.9357878 L486.245131,16.4357878 L485.809343,16.6809184 L485.319082,15.8093429 L485.754869,15.5642122 L492.089,12 L0,12 L0,11 L492.093,11 L485.754869,7.43578777 L485.319082,7.19065715 L485.809343,6.31908161 Z" fill="#333333" fill-rule="nonzero"></path>
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="178" y="0" width="137" height="24"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="218.025391" y="16">Capabilities</tspan>
+            </text>
+        </g>
+        <g id="Accept" transform="translate(247.000000, 306.000000)">
+            <path id="Arrow" d="M485.809343,6.31908161 L486.245131,6.56421223 L494.245131,11.0642122 L495.019864,11.5 L494.245131,11.9357878 L486.245131,16.4357878 L485.809343,16.6809184 L485.319082,15.8093429 L485.754869,15.5642122 L492.089,12 L0,12 L0,11 L492.093,11 L485.754869,7.43578777 L485.319082,7.19065715 L485.809343,6.31908161 Z" fill="#333333" fill-rule="nonzero"></path>
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="178" y="0" width="137" height="24"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="230.233398" y="16">Accept</tspan>
+            </text>
+        </g>
+        <g id="PS_RDY" transform="translate(248.000000, 404.000000)">
+            <path id="Arrow" d="M485.809343,6.31908161 L486.245131,6.56421223 L494.245131,11.0642122 L495.019864,11.5 L494.245131,11.9357878 L486.245131,16.4357878 L485.809343,16.6809184 L485.319082,15.8093429 L485.754869,15.5642122 L492.089,12 L0,12 L0,11 L492.093,11 L485.754869,7.43578777 L485.319082,7.19065715 L485.809343,6.31908161 Z" fill="#333333" fill-rule="nonzero"></path>
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="178" y="0" width="137" height="24"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="226.706055" y="16">PS_RDY</tspan>
+            </text>
+        </g>
+        <g id="Request" transform="translate(248.000000, 257.000000)">
+            <path id="Arrow" d="M8.19065715,6.31908161 L8.68091839,7.19065715 L8.24513062,7.43578777 L1.908,11 L494,11 L494,12 L1.908,12 L8.24513062,15.5642122 L8.68091839,15.8093429 L8.19065715,16.6809184 L7.75486938,16.4357878 L-0.24513062,11.9357878 L-1.01986443,11.5 L-0.24513062,11.0642122 L7.75486938,6.56421223 L8.19065715,6.31908161 Z" fill="#333333" fill-rule="nonzero"></path>
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="178" y="0" width="137" height="24"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="226.457031" y="16">Request</tspan>
+            </text>
+        </g>
+        <g id="Supply-5V" transform="translate(179.000000, 110.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="0" y="0" width="137" height="24"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="44.2412109" y="16">Supply 5V</tspan>
+            </text>
+        </g>
+        <g id="Determine-CC-contact-source" transform="translate(179.000000, 159.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="0" y="0" width="137" height="24"></rect>
+            <text id="Determine-CC-contact" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="15.0117188" y="16">Determine CC contact</tspan>
+            </text>
+        </g>
+        <g id="Determine-CC-contact-sink" transform="translate(673.000000, 159.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="0" y="0" width="137" height="24"></rect>
+            <text id="Determine-CC-contact" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="15.0117188" y="16">Determine CC contact</tspan>
+            </text>
+        </g>
+        <g id="Supply-5V-Copy" transform="translate(179.000000, 355.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#EAF2FA" x="0" y="0" width="137" height="24"></rect>
+            <text id="Supply-new-voltage" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="20.4726562" y="16">Supply new voltage</tspan>
+            </text>
+        </g>
+        <g id="7" transform="translate(99.000000, 406.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">7</tspan>
+            </text>
+        </g>
+        <g id="6" transform="translate(99.000000, 357.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">6</tspan>
+            </text>
+        </g>
+        <g id="5" transform="translate(99.000000, 308.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">5</tspan>
+            </text>
+        </g>
+        <g id="4" transform="translate(99.000000, 259.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">4</tspan>
+            </text>
+        </g>
+        <g id="3" transform="translate(99.000000, 210.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">3</tspan>
+            </text>
+        </g>
+        <g id="2" transform="translate(99.000000, 163.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">2</tspan>
+            </text>
+        </g>
+        <g id="1" transform="translate(99.000000, 110.000000)">
+            <circle id="Oval" fill="#2F6399" cx="10" cy="10" r="10"></circle>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#FFFFFF">
+                <tspan x="7.12011719" y="14">1</tspan>
+            </text>
+        </g>
+    </g>
+</svg>

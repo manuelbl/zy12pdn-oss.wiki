@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="751px" height="153px" viewBox="0 0 751 153" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="background: #FFFFFF;">
+    <title>usb-pd-source-and-sink</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Consumer" transform="translate(617.000000, 43.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#D8D8D8" x="0" y="0" width="107" height="70" rx="10"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="27.890625" y="39">Consumer</tspan>
+            </text>
+        </g>
+        <g id="Power-sink" transform="translate(379.000000, 28.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#C8DCF1" x="0" y="0" width="153" height="99" rx="10"></rect>
+            <text id="ZY12PDN-(sink)" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="52.6855469" y="49">ZY12PDN</tspan>
+                <tspan x="62.0107422" y="63">(sink)</tspan>
+            </text>
+        </g>
+        <g id="Power-source" transform="translate(25.000000, 28.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#C8DCF1" x="0" y="0" width="153" height="99" rx="10"></rect>
+            <text id="Power-supply-(source" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="41.9042969" y="49">Power supply</tspan>
+                <tspan x="55.6738281" y="63">(source)</tspan>
+            </text>
+        </g>
+        <g id="USB-C-cable" transform="translate(178.000000, 63.000000)">
+            <rect id="Rectangle" stroke="#333333" fill="#A3BEDA" x="0" y="5" width="201" height="19"></rect>
+            <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="69.5791016" y="18">USB-C cable</tspan>
+            </text>
+            <path d="M0,28 L0,0 L25,0 C27.209139,-4.05812251e-16 29,1.790861 29,4 L29,24 C29,26.209139 27.209139,28 25,28 L0,28 Z" id="Combined-Shape" stroke="#333333" fill="#859CB3"></path>
+            <path d="M172,28 L172,0 L197,0 C199.209139,-4.05812251e-16 201,1.790861 201,4 L201,24 C201,26.209139 199.209139,28 197,28 L172,28 Z" id="Combined-Shape" stroke="#333333" fill="#859CB3" transform="translate(186.500000, 14.000000) rotate(180.000000) translate(-186.500000, -14.000000) "></path>
+        </g>
+        <line x1="532.5" y1="76.5" x2="617.5" y2="76.5" id="Line" stroke="#666666" stroke-width="6"></line>
+    </g>
+</svg>
