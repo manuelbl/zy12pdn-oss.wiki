@@ -2,7 +2,7 @@ This short introduction explains the a few UBS Power Delivery (PD) concepts rele
 
 ## Source and sink
 
-<img src="images/usb-pd-source-and-sink@2x.png" alt="USB PD source and sink">
+<img src="images/usb-pd-source-and-sink.svg" alt="USB PD source and sink">
 
 The ZY12PDN board acts as a *USB PD sink*, i.e. it consumes power. It is connected to a power supply via a USB-C cable. As the name implies, the power supply provides the power and acts as a *USB PD source*.
 
@@ -18,7 +18,7 @@ The USB-C socket has two contacts for the CC signal: CC1 and CC2. Only one of th
 As you are certainly aware, the USB-C plug is reversible and can thus be inserted in two different ways. The CC asymmetry in the cable allows both ends to determine how the USB-C lines are connected, in particular how the high-speed data pairs are connected. This isn't relevant in this scenario. But the asymmetry affects the software. 
 
 
-<img src="images/usb-pd-cc-line@2x.png" alt="USB PD source and sink">
+<img src="images/usb-pd-cc-line.svg" alt="USB PD source and sink">
 
 When the sink is connected to the source, they both will initially determine which of the contacts is connected.
 
@@ -41,7 +41,7 @@ When the sink is connected to the source, the power negotiation consists of thes
 
 7. The source sends a *PS_RDY* message indicating that the new voltage is now available.
 
-<img src="images/usb-pd-power-negotiation@2x.png" alt="USB PD source and sink">
+<img src="images/usb-pd-power-negotiation.svg" alt="USB PD source and sink">
 
 This sequence contains many time constraints. As an example: if the sink does not respond to the *Source Capabilities* message with a *Request* message within 30ms, the power negoiation starts over.
 
