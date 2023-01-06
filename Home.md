@@ -1,12 +1,12 @@
 Welcome to the wiki of the ZY12PDN open-source software!
 
 
-- [Build and uplod the firmware](Build-and-upload.md)
+- [Build and uplod the firmware](Build-and-upload)
 
-- [Hardware analysis](Hardware-analysis.md)
+- [Hardware analysis](Hardware-analysis)
 
-- [Hardware versions](Hardware-versions.md)
+- [Hardware versions](Hardware-versions)
 
-- [USB PD introduction](USB-PD-introduction.md)
+- [USB PD introduction](USB-PD-introduction)
 
-- [Software implementation notes](Implementation-notes.md)
+- [Software implementation notes](Implementation-notes)
