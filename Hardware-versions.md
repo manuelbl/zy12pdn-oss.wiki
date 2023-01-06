@@ -33,4 +33,4 @@ The code hasn't been tested with this board yet. It might require minor modifica
 
 The ZYPDE board from *YZXStudio* looks like a successor to the ZY12PDN. It supports additional modes incl. UDB PD 3.0 and 120W. It uses a GigaDevice GD32E230F8V6 microcontroller. It's a more capable microcontroller with a Cortex-M23 CPU, 72 MHz clock, 8 KB of RAM and 64 KB of flash in a small LGA20 package.
 
-This code hasn't been tested with this board yet. It will not work without modification.
+This code certainly will not work on this board. It is even unclear how it would be uploaded since there are no debugging pads on the back side.

@@ -62,7 +62,7 @@ The hardware abstraction layer (HAL) encapsulates board and microcontroller spec
 
 - Clock configuration
 
-- Simple timer will millisecond resolution (timestamp, check for expired time)
+- Simple timer with millisecond resolution (get timestamp, check for expired time)
 
 - Simple interface to LED (color and blink rate can be set)
 
@@ -71,5 +71,5 @@ The hardware abstraction layer (HAL) encapsulates board and microcontroller spec
 - I2C communication
 
 
-The I2C communication is a bit-bang implementation as the FUSB302's I2C lines are not connected to the microcontroller supporting hardware I2C. The bit-bang implementation can be found in the `i2c_bit_bang` class.
+The I2C communication is a bit-bang implementation as the FUSB302's I2C lines are not connected to the correct microcontroller pins for using hardware I2C. The bit-bang implementation can be found in the `i2c_bit_bang` class.
 
