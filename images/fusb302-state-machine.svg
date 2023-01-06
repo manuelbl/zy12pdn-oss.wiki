@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="677px" height="321px" viewBox="0 0 677 321" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="background: #FFFFFF;">
+    <title>fusb302-state-machine</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group" transform="translate(76.000000, 32.000000)">
+            <g id="USB_20" transform="translate(107.000000, 0.000000)">
+                <ellipse id="Oval" stroke="#333333" fill="#EAF2FA" cx="43.5" cy="43" rx="43.5" ry="43"></ellipse>
+                <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                    <tspan x="24.359375" y="47">USB_20</tspan>
+                </text>
+            </g>
+            <g id="USB_PD_WAIT" transform="translate(377.000000, 0.000000)">
+                <ellipse id="Oval" stroke="#333333" fill="#EAF2FA" cx="43.5" cy="43" rx="43.5" ry="43"></ellipse>
+                <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                    <tspan x="6.80761719" y="47">USB_PD_WAIT</tspan>
+                </text>
+            </g>
+            <g id="USB_PD" transform="translate(377.000000, 183.000000)">
+                <ellipse id="Oval" stroke="#333333" fill="#EAF2FA" cx="43.5" cy="43" rx="43.5" ry="43"></ellipse>
+                <text font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                    <tspan x="22.7832031" y="47">USB_PD</tspan>
+                </text>
+            </g>
+            <g id="USB_RETRY_WAIT" transform="translate(107.000000, 183.000000)">
+                <ellipse id="Oval" stroke="#333333" fill="#EAF2FA" cx="43.5" cy="43" rx="43.5" ry="43"></ellipse>
+                <text id="USB_RETRY-_WAIT" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                    <tspan x="12.6425781" y="43">USB_RETRY</tspan>
+                    <tspan x="27.0244141" y="57">_WAIT</tspan>
+                </text>
+            </g>
+            <path id="Path" d="M150.5,86 L150.820894,101.649186 L145.517064,99.1314799 C142.264948,108.847248 140.634766,120.637292 140.634766,134.5 C140.634766,155.04271 144.379756,171.024079 151.837485,182.45354 L150.162515,183.54646 C142.466599,171.751963 138.634766,155.399999 138.634766,134.5 C138.634766,120.327237 140.319547,108.250351 143.697546,98.2676962 L138.173188,95.6462271 L150.5,86 Z" fill="#333333" fill-rule="nonzero"></path>
+            <path id="Path-Copy-2" d="M431.5,86 L431.820894,101.649186 L426.517064,99.1314799 C423.264948,108.847248 421.634766,120.637292 421.634766,134.5 C421.634766,155.04271 425.379756,171.024079 432.837485,182.45354 L431.162515,183.54646 C423.466599,171.751963 419.634766,155.399999 419.634766,134.5 C419.634766,120.327237 421.319547,108.250351 424.697546,98.2676962 L419.173188,95.6462271 L431.5,86 Z" transform="translate(426.317383, 134.500000) rotate(180.000000) translate(-426.317383, -134.500000) " fill="#333333" fill-rule="nonzero"></path>
+            <path id="Path" d="M290.333451,-54.1826172 L293.40723,-38.8349177 L287.660137,-40.4013358 C283.100241,-20.1140995 280.817383,5.79474134 280.817383,37.3173828 C280.817383,76.3115923 284.471992,106.711298 291.765663,128.499949 L289.869102,129.134816 C282.496107,107.109196 278.817383,76.5089015 278.817383,37.3173828 C278.817383,5.61410233 281.119089,-20.4646438 285.728344,-40.9266914 L279.899559,-42.5149739 L290.333451,-54.1826172 Z" transform="translate(285.317383, 37.317383) rotate(90.000000) translate(-285.317383, -37.317383) " fill="#333333" fill-rule="nonzero"></path>
+            <path id="Path-Copy" d="M290.333451,139.817383 L293.40723,155.165082 L287.660137,153.598664 C283.100241,173.8859 280.817383,199.794741 280.817383,231.317383 C280.817383,270.311592 284.471992,300.711298 291.765663,322.499949 L289.869102,323.134816 C282.496107,301.109196 278.817383,270.508901 278.817383,231.317383 C278.817383,199.614102 281.119089,173.535356 285.728344,153.073309 L279.899559,151.485026 L290.333451,139.817383 Z" transform="translate(285.317383, 231.317383) rotate(-90.000000) translate(-285.317383, -231.317383) " fill="#333333" fill-rule="nonzero"></path>
+            <circle id="Oval" fill="#333333" cx="12.5" cy="42.5" r="12.5"></circle>
+            <path id="Line-2" d="M93.4578336,35.5849755 L107.5,42.5 L93.5426806,49.5847184 L93.506,43.584 L25.0060605,43.9999816 L24.0060789,44.0060421 L23.9939579,42.0060789 L24.9939395,42.0000184 L93.493,41.584 L93.4578336,35.5849755 Z" fill="#333333" fill-rule="nonzero"></path>
+            <path id="Line-2-Copy" d="M391.324145,74.6234355 L392.376565,76.3241452 L391.52621,76.8503548 L201.431,194.483 L204.588436,199.585548 L189,201 L197.2215,187.68058 L200.379,192.783 L390.47379,75.1496452 L391.324145,74.6234355 Z" fill="#333333" fill-rule="nonzero"></path>
+            <text id="start" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="45.4511719" y="36">start</tspan>
+            </text>
+            <text id="source-detected" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="245.34375" y="25">source detected</tspan>
+            </text>
+            <text id="message-received" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="446.013672" y="128">message</tspan>
+                <tspan x="447.929688" y="142">received</tspan>
+            </text>
+            <text id="timeout-(no-message" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="251.892578" y="103">timeout</tspan>
+                <tspan x="238.685547" y="117">(no message</tspan>
+                <tspan x="246.601562" y="131">in 300ms)</tspan>
+            </text>
+            <text id="reset-received" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="284.226562" y="214">reset</tspan>
+                <tspan x="275.929688" y="228">received</tspan>
+            </text>
+            <text id="timeout-(500-ms)" font-family="DINAlternate-Bold, DIN Alternate" font-size="12" font-weight="bold" fill="#000000">
+                <tspan x="88.8925781" y="132">timeout</tspan>
+                <tspan x="86.5957031" y="146">(500 ms)</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
