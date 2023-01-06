@@ -18,7 +18,22 @@ The sink layer mainly consists of the `pd_sink` class and provides the interface
 
 Internally, the class is also responsible for decoding and encoding USB PD messages.
 
-When modifying `main.cpp`, the `pd_sink` class is used to be notified about the source capabilities and to change power and current.
+
+### Supported PD messages
+
+The class `pd_sink` processes or sends the following messages:
+
+ - *Capabilities*: The source announces the supported voltages (called "capabilities"). The sink must immediately request one of them.
+ - *Request*: The sink requests a specific voltage and maximum current.
+ - *Accept*: The source confirms the requested voltage. The new voltage is not ready yet.
+ - *Reject*: The source rejects the requested voltage.
+ - *PS_RDY*: The source indicates that the requested voltage has been applied.
+
+
+### Programmable Power Supply (PPS)
+
+The "user interface" with the single button switches between the available fixed voltages. Only in edge cases will it use programmable (PPS) voltages even though the class `pd_sink` fully supports it. If a PPS capability is request, it needs to be re-requested every 10 seconds. Otherwise the source will return to 5V. This is implemented. `pd_sink` takes care of it.
+
 
 
 ## PD controller
@@ -57,3 +72,4 @@ The hardware abstraction layer (HAL) encapsulates board and microcontroller spec
 
 
 The I2C communication is a bit-bang implementation as the FUSB302's I2C lines are not connected to the microcontroller supporting hardware I2C. The bit-bang implementation can be found in the `i2c_bit_bang` class.
+

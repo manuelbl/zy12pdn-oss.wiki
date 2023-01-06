@@ -10,3 +10,5 @@ Welcome to the wiki of the ZY12PDN open-source software!
 - [USB PD introduction](USB-PD-introduction)
 
 - [Software implementation notes](Implementation-notes)
+
+- [Debugging hints](Debugging-hints)

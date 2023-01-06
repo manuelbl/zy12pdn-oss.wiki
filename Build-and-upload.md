@@ -22,6 +22,17 @@ Either solder wires to them, or use a 4-pin adapter with pogo pins to connect a 
 Connect the SWD pads with an ST-Link, J-Link or Black Magic Probe to your computer and click the upload icon in the status bar of Visual Studio Code.
 
 
+## Providing power
+
+If you debug probe does not provide power to the ZY12PDN board, it needs to be supplied differently for uploading the firmware. The options are:
+
+- Feed power to the USB connector from a non USB PD power supply
+- Feed 3.3V to the VCC pad on the bottom side of the board
+- Feed 5V to the output terminal
+
+Do not connect the board to a USB PD power supply during firmware upload. There is a conflict between the FUSB302 interrupt line and the SWDIO line. The interrupt line is activated as soon as a USB PD power source is detected. From that moment, it is no longer possible to use SWD.
+
+
 ## Flash Protection
 
 As sold, some of the boards have flash protection enabled. It can be disabled using openocd. Note: This command erases the flash memory.

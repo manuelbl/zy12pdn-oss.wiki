@@ -7,7 +7,7 @@ The SWD programming port is available as 4 pads on the back side of the board.
 
 ## Components
 
-![Components](images/components.jpg)
+![Components](images/components.png)
 
 | Label | Component | Purpose |
 | ----- | --------- | ------- |
