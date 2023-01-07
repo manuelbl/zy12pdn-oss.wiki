@@ -73,3 +73,43 @@ The hardware abstraction layer (HAL) encapsulates board and microcontroller spec
 
 The I2C communication is a bit-bang implementation as the FUSB302's I2C lines are not connected to the correct microcontroller pins for using hardware I2C. The bit-bang implementation can be found in the `i2c_bit_bang` class.
 
+
+## Additional classes and files
+
+### Class `eeprom`
+
+Since the STM32F030 has no EEPROM to save configuration values, an EEPROM must be emulated in flash memory. The two top most flash pages are used for that purpose, i.e. the flash space from 14K to 16K (relative to the start). This is not explicitly declared in a linker script. So there will be no warning if the code is bigger than 14K and interfers with the EEPROM emulation.
+
+The basic concepts are also outlined in the [AN4061 Application Note – EEPROM emulation in STM32F0xx microcontrollers](https://www.st.com/resource/en/application_note/an4061-eeprom-emulation-in-stm32f0xx-microcontrollers-stmicroelectronics.pdf). They are:
+
+- Since a flash page needs to be erased before writing, the flash memory could quickly wear out if the page was erased every time a configuration value is saved. So small entries with key/value pairs are appended until the flash page is full. The last entry for a given key is the current one. The flash page only needs to be erased when it is full.
+
+- When a flash page is full, the current value for each key is copied to the other page. This page then becomes the active page. The copying is done in a way that a valid state can be recovered if the system failed during the copy process.
+
+
+### File `pd_debug`
+
+Since the USB PD protocol is timing sensitive, using blocking serial communication for debugging output would interfer with successful USB PD communication and thus introduce failures that are just an artifact of debugging. So asynchronous serial output is used.
+
+Debugging output is written to a circular buffer. The data in the buffer is then transmitted piece by piece over UART using DMA. Sending the debugging output will never block the code. However, if the buffer is full, debugging output will be discarded.
+
+The only available debug function is `debug_log(const char* msg, int val)`. The `msg` parameter is actually a `printf` format. So it is possible to either output a fixed string or a string with an integer number, e.g.:
+
+```c++
+debug_log("start\r\n");
+
+debug_log("selected voltage: %d\r\n", voltage);
+
+debug_log("register value: 0x%04x\r\n", voltage);
+```
+
+This debugging code is only compiled if the flag `PD_DEBUG` has been defined. If it is not defined, `debug_log()` calls will be removed by the compiler.
+
+
+### Class `queue`
+
+The `queue` class is a FIFO queue. In this software, it is used to communicate events from the PD controller (`fusb302`) to the PD sink (`pd_sink`). Events can occur in rapid succession as PD messages are usually shorter than the time it takes to read status and the message over I2C. So `fusb302::poll()` will process all available events and store them in the queue before returning.
+
+The queue is multi-threading and interrupt safe as long as there is only one reader and one writer. This feature is not used at the moment.
+
+Internally, the queue uses a circular buffer with separate *"pointers"* for writer's head and the reader's tail.
