@@ -31,6 +31,8 @@ The SWD programming port is available as 4 pads on the back side of the board.
 | LED1  | TJ-S1615SW6TGLCCYRGB-A5 (or similar)| RGB LED |
 | USBC1 | 918-418K2023S40001 (or similar) | USB-C female connector, 16 pin |
 
+For the STM32 pinout see [STM32F030F4 Quick Reference](https://hw-by-design.blogspot.com/2018/07/arm-stm32f030f4-quick-reference.html).
+
 
 ## Notes
 
