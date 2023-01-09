@@ -141,3 +141,79 @@ int main() {
     }
 }
 ```
+
+
+## Selecting a specific capability
+
+The next example looks for a capability providing 20 V with at least 2A of current. If it is found, it is requested. If not, it stays at 5V. The led is blue for 20V (at at least 2A) and flashing in red otherwise.
+
+```c++
+#include "pd_sink.h"
+
+using namespace usb_pd;
+
+mcu_hal usb_pd::hal;
+pd_sink power_sink;
+
+int voltage = 5000;
+const source_capability* pps_cap = nullptr;
+
+// called when the USB PD controller triggers an event
+void sink_callback(callback_event event) {
+
+    if (event == callback_event::source_caps_changed) {
+        // source has announced its capabilities; sink must request voltage
+        // search capability with 20V and 2A
+        for (int i = 0; i < power_sink.num_source_caps; i++) {
+            auto cap = &power_sink.source_caps[i];
+            if (cap->min_voltage <= 20000 && cap->voltage >= 20000
+                    && cap->max_current >= 2000) {
+                power_sink.request_power_from_capability(i, 20000, 2000);
+                return;
+            }
+        }
+
+        // no matching voltage found; select 5V
+        power_sink.request_power(5000);
+
+    } else {
+        // set LED color
+        if (power_sink.active_voltage == 20000)
+            hal.set_led(color::blue);
+        else
+            hal.set_led(color::red, 500, 500);
+    }
+}
+
+int main() {
+    // initialize the board
+    hal.init();
+    hal.set_led(color::red, 500, 500);
+
+    // initialize PD power sink
+    power_sink.set_event_callback(sink_callback);
+    power_sink.init();
+
+    // loop and poll
+    while (true) {
+        hal.poll();
+        power_sink.poll();
+    }
+}
+```
+Since the ZY12PDN board does not have a switch to turn off the output in case the voltage or current is insufficient, this modified firmware can be combined with the below circuit. It turns off the output below approx. 15V.
+
+<img src="images/schematic-power-switch.svg" width="100%" alt="Schematic Power Switch">
+
+The output of the ZY12PDN board is connected to *VBUS* and *GND*. The power consumer is connected to *OUT* and *GND*. The circuit uses a high-side switch so the ground can be shared.
+
+For the bipolar transistor (Q1) almost any NPN transistor will work. The P-channel MOSFET (Q2) however will need to be suitable for the high voltages and currents. In particular:
+
+- V<sub>DS</sub> ≤ -30V
+- V<sub>GS</sub> ≤ -20V
+- R<sub>DS (on)</sub> ≤ 50mΩ
+- I<sub>D</sub> > 3A (or whatever is needed)
+
+This circuit is not designed to be operated with an input voltage in the range between 12V and 17V (except for short transitions). 
+
+(Test this circuit thouroghly. I'm not an electrial engineer.)
