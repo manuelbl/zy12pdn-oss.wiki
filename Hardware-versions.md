@@ -22,9 +22,9 @@ The code works without modification.
 
 <img src="images/ZY12PDN-HK32F030F4.png" width="400">
 
-Some versions seem to have a HK32F030F4 microcontroller, which likely is a 1-to-1 replacement for the STM32 microcontroller. The microcontroller is in a TSSOP20 package as well.
+Some boards use a HK32F030F4 microcontroller, which likely is a 1-to-1 replacement for the STM32 microcontroller. The microcontroller is in a TSSOP20 package as well.
 
-The code hasn't been tested with this board yet. It might require minor modifications.
+The code works without modification.
 
 
 ## ZYPDE
