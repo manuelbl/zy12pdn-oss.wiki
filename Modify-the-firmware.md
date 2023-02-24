@@ -216,4 +216,6 @@ For the bipolar transistor (Q1) almost any NPN transistor will work. The P-chann
 
 This circuit is not designed to be operated with an input voltage in the range between 12V and 17V (except for short transitions). 
 
-(Test this circuit thouroghly. I'm not an electrial engineer.)
+Test the circuit thoroughly. I'm not an electrical engineer.
+
+It seems that the circuit was the basis for a discussion on [Electrical Engineering](https://electronics.stackexchange.com/questions/655221/p-channel-mosfet-gating-circuit-that-passes-voltages-above-17-v) on Stack Exchange.
