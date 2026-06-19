@@ -1,7 +1,7 @@
 Welcome to the wiki of the ZY12PDN open-source software!
 
 
-- [Build and uplod the firmware](Build-and-upload)
+- [Build and upload the firmware](Build-and-upload)
 
 - [Hardware analysis](Hardware-analysis)
 
